@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(245, 245, 245);
+    background-image: url(imagem/home.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 1;
+}
+
+.tempo-atual {
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.local {
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+}
+
+.graus {
+    font-size: 120px;
+    margin: 0;
+}
+
+.info-clima {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    background-color: transparent;
+}
+
+.previsao {
+    background-color: rgba(0, 0, 0, 0.637);
+    border-radius: 50px;
+    padding: 20px;
+    margin: 5px;
+}
+
+.datas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.dias {
+    flex-grow: 1;
+    margin: 0;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    padding: 30px;
+    gap: 10px;
+}
+
+.card-item {
+    background-color: rgba(0, 0, 0, 0.637);
+    border-radius: 25px;
+    padding: 20px;
+}
