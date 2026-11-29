@@ -1,62 +1,94 @@
-# 🌤️ Aplicativo de Clima
+# 🌤️ Weather App — Aplicativo de Clima
 
-Um aplicativo de previsão do tempo que estou desenvolvendo com o objetivo de criar uma interface moderna, intuitiva e responsiva.
+Um aplicativo de previsão do tempo desenvolvido com **HTML, CSS e JavaScript**, com o objetivo de apresentar informações meteorológicas de forma simples, moderna e intuitiva.
 
-🚧 **Status:** Em desenvolvimento ativo — atualizações diárias!
+🚧 **Status: Em desenvolvimento**
+
+Estou desenvolvendo este projeto diariamente, adicionando funcionalidades, aprimorando o visual e aprendendo novas tecnologias durante o processo.
+
+---
 
 ## 📸 Prévia do projeto
 
-> Em breve: imagens e demonstração do aplicativo.
-
-## 🎯 Objetivo
-
-Desenvolver um aplicativo de clima que permita consultar informações meteorológicas de maneira simples, rápida e visualmente agradável.
+> Em breve: imagens da interface do aplicativo.
 
 ## ✨ Funcionalidades
 
-- [ ] Consultar clima por cidade.
-- [ ] Exibir temperatura atual.
-- [ ] Mostrar sensação térmica.
-- [ ] Exibir umidade do ar.
-- [ ] Mostrar velocidade do vento.
-- [ ] Exibir condições climáticas.
-- [ ] Previsão para os próximos dias.
-- [ ] Layout responsivo para celulares e computadores.
+- [x] Estrutura inicial da interface.
+- [x] Exibição da temperatura.
+- [x] Previsão do tempo para cinco dias (estrutura visual).
+- [x] Cards de informações meteorológicas.
+- [x] Estilização com CSS.
+- [x] Layout utilizando Flexbox e Grid.
+- [x] Captura da localização do usuário.
+- [x] Integração inicial com API de clima.
+- [ ] Buscar dados meteorológicos reais.
+- [ ] Atualizar automaticamente as informações na interface.
+- [ ] Exibir previsão real para os próximos cinco dias.
+- [ ] Adicionar ícones para as condições climáticas.
+- [ ] Melhorar a responsividade para dispositivos móveis.
 
 ## 🛠️ Tecnologias utilizadas
 
-- HTML5
-- CSS3
-- JavaScript
-- API de previsão do tempo
+| Tecnologia | Utilização |
+|---|---|
+| HTML5 | Estrutura da aplicação |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Lógica e manipulação do DOM |
+| Open-Meteo API | Consulta de dados meteorológicos |
+| Geolocation API | Obtenção da localização do usuário |
+
+## 🌎 API utilizada
+
+Este projeto utiliza a [Open-Meteo](https://open-meteo.com/), uma API de previsão meteorológica.
+
+A API permite consultar informações utilizando coordenadas geográficas, como latitude e longitude.
+
+## 📂 Estrutura do projeto
+
+```text
+weather-app/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── imagem/
+    └── home.jpg
+```
+
+## 📚 Objetivo do projeto
+
+Este projeto faz parte da minha jornada de aprendizado em desenvolvimento web.
+
+Meu objetivo é praticar e aprimorar meus conhecimentos em:
+
+- HTML e estruturação de páginas.
+- CSS, Flexbox e CSS Grid.
+- JavaScript e manipulação do DOM.
+- Consumo de APIs utilizando Fetch.
+- Geolocalização do navegador.
+- Responsividade e experiência do usuário.
 
 ## 📅 Diário de desenvolvimento
 
-Este projeto é atualizado diariamente. Aqui registro minha evolução, novas funcionalidades, melhorias e correções.
+Estou atualizando este repositório diariamente para registrar minha evolução, implementar melhorias e acompanhar o desenvolvimento do aplicativo.
 
-| Data | Atualização |
-|---|---|
-| 29/11/2026 | Desenvolvimento em andamento. |
-| Próximas atualizações | Novas funcionalidades e melhorias. |
+**29/11/2026 — Desenvolvimento inicial**
+- Criação da estrutura HTML.
+- Desenvolvimento inicial do layout com CSS.
+- Criação dos cards meteorológicos.
+- Implementação da captura de localização.
+- Primeiros testes de integração com a API Open-Meteo.
 
-> O diário será atualizado conforme o desenvolvimento do projeto.
+*Novas atualizações serão registradas conforme o projeto evoluir.*
 
-## 📱 Responsividade
+---
 
-O objetivo é oferecer uma boa experiência em diferentes dispositivos:
+## 🚀 Próximas atualizações
 
-- 💻 Computadores
-- 📱 Smartphones
-- 📟 Tablets
+O projeto continua em desenvolvimento. Novas funcionalidades, melhorias visuais e correções serão adicionadas ao longo dos próximos dias.
 
-## 🚀 Próximos passos
+⭐ Se gostou do projeto, considere deixar uma estrela no repositório!
 
-- Melhorar o design da interface.
-- Implementar consulta de cidades.
-- Integrar os dados meteorológicos.
-- Adicionar animações e transições.
-- Aprimorar a experiência mobile.
-
-## 👨‍💻 Desenvolvedor
-
-Projeto desenvolvido individualmente como parte do meu aprendizado e evolução
+**Desenvolvido por mim, com dedicação e aprendizado diário.**
