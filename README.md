@@ -22,7 +22,7 @@ Estou desenvolvendo este projeto diariamente, adicionando funcionalidades, aprim
 - [x] Layout utilizando Flexbox e Grid.
 - [x] Captura da localização do usuário.
 - [x] Integração inicial com API de clima.
-- [ ] Buscar dados meteorológicos reais.
+- [x] Buscar dados meteorológicos reais.
 - [ ] Atualizar automaticamente as informações na interface.
 - [ ] Exibir previsão real para os próximos cinco dias.
 - [ ] Adicionar ícones para as condições climáticas.
@@ -59,7 +59,7 @@ weather-app/
 
 ## 📚 Objetivo do projeto
 
-Este projeto faz parte da minha jornada de aprendizado em desenvolvimento web.
+Este projeto faz parte da minha jornada de aprendizado em desenvolvimento web focado em Front-end.
 
 Meu objetivo é praticar e aprimorar meus conhecimentos em:
 
@@ -92,3 +92,5 @@ O projeto continua em desenvolvimento. Novas funcionalidades, melhorias visuais 
 ⭐ Se gostou do projeto, considere deixar uma estrela no repositório!
 
 **Desenvolvido por mim, com dedicação e aprendizado diário.**
+
+## atualizado 30/11/2026
