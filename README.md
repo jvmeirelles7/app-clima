@@ -93,4 +93,4 @@ O projeto continua em desenvolvimento. Novas funcionalidades, melhorias visuais 
 
 **Desenvolvido por mim, com dedicação e aprendizado diário.**
 
-## atualizado 30/11/2026
+## atualizado 02/11/2026

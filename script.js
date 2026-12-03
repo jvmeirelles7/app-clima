@@ -22,8 +22,10 @@ function chegou(graus) {
 };
 
 
+
 function mostralocal(dadoslocal) {
-    const localAtual = dadoslocal.localityInfo.administrative[2].name;
+    const cidadeaAtual = dadoslocal.localityInfo.administrative
+    const localAtual = cidadeaAtual[cidadeaAtual.length - 1].name;
     elementoCidade.textContent = localAtual;
 };
 
@@ -44,9 +46,9 @@ function mostratempo(dadostempo) {
     if (0 === condicao || 1 === condicao) {
         elementoCondicao.textContent = 'Céu limpo'
     }
-    else if(2 === condicao || 3 === condicao) {
+    else if (2 === condicao || 3 === condicao) {
         elementoCondicao.textContent = 'Nublado'
-    } 
+    }
     else if (45 === condicao || 48 === condicao) {
         elementoCondicao.textContent = 'Neblina'
     }
@@ -77,6 +79,28 @@ function mostratempo(dadostempo) {
     else if (96 === condicao || 99 === condicao) {
         elementoCondicao.textContent = 'Tempestade com granizo'
     };
+
+
+    // PREVISAO 5 DIAS
+    const previsao = document.querySelectorAll('.dias');
+    const preMax = document.querySelectorAll('.premax');
+    const preMin = document.querySelectorAll('.premin');
+
+    preMax[0].textContent = Math.round(dadostempo.daily.temperature_2m_max[1]) + '°';
+    preMin[0].textContent = Math.round(dadostempo.daily.temperature_2m_min[1]) + '°';
+
+    preMax[1].textContent = Math.round(dadostempo.daily.temperature_2m_max[2]) + '°';
+    preMin[1].textContent = Math.round(dadostempo.daily.temperature_2m_min[2]) + '°';
+
+    preMax[2].textContent = Math.round(dadostempo.daily.temperature_2m_max[3]) + '°';
+    preMin[2].textContent = Math.round(dadostempo.daily.temperature_2m_min[3]) + '°';
+
+    preMax[3].textContent = Math.round(dadostempo.daily.temperature_2m_max[4]) + '°';
+    preMin[3].textContent = Math.round(dadostempo.daily.temperature_2m_min[4]) + '°';
+
+    preMax[4].textContent = Math.round(dadostempo.daily.temperature_2m_max[5]) + '°';
+    preMin[4].textContent = Math.round(dadostempo.daily.temperature_2m_min[5]) + '°';
+    console.log(dadostempo.daily);
 };
 
 navigator.geolocation.getCurrentPosition(localizacao);
