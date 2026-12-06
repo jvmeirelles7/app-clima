@@ -2,8 +2,11 @@ const elementoCidade = document.getElementById('cidade');
 const elementoTemperatura = document.getElementById('temperatura');
 const elementoMaxMin = document.getElementById('max-min');
 const elementoCondicao = document.getElementById('condicao');
+const elementoIcone = document.querySelector('.icone');
+const elementoPrevButton = document.getElementById('prev-button');
 
 
+// Função para obter a localização do usuário e buscar os dados de previsão do tempo
 function localizacao(loc) {
     const latitude = loc.coords.latitude;
     const longitude = loc.coords.longitude;
@@ -20,15 +23,23 @@ function localizacao(loc) {
 function chegou(graus) {
     return (graus.json());
 };
-
-
-
+// Função para exibir a cidade atual
 function mostralocal(dadoslocal) {
     const cidadeaAtual = dadoslocal.localityInfo.administrative
     const localAtual = cidadeaAtual[cidadeaAtual.length - 1].name;
     elementoCidade.textContent = localAtual;
 };
 
+// exibir
+elementoPrevButton.addEventListener('click', function () {
+    const previsao = document.querySelectorAll('.data-extras');
+    previsao.forEach((item) => {
+        item.style.display = 'flex';
+    });
+});
+
+
+// Função para exibir os dados de previsão do tempo
 function mostratempo(dadostempo) {
 
     // temperatura do dia atual
@@ -45,39 +56,51 @@ function mostratempo(dadostempo) {
     elementoCondicao.textContent = condicao;
     if (0 === condicao || 1 === condicao) {
         elementoCondicao.textContent = 'Céu limpo'
+        elementoIcone.textContent = '☀️'
     }
     else if (2 === condicao || 3 === condicao) {
         elementoCondicao.textContent = 'Nublado'
+        elementoIcone.textContent = '☁️'
     }
     else if (45 === condicao || 48 === condicao) {
         elementoCondicao.textContent = 'Neblina'
+        elementoIcone.textContent = '🌫️'
     }
     else if (51 === condicao || 56 === condicao || 53 === condicao || 55 === condicao || 57 === condicao) {
         elementoCondicao.textContent = 'Chuva'
+        elementoIcone.textContent = '🌧️'
     }
     else if (61 === condicao || 66 === condicao || 80 === condicao) {
         elementoCondicao.textContent = 'Chuva leve'
+        elementoIcone.textContent = '🌦️'
     }
     else if (63 === condicao || 81 === condicao) {
         elementoCondicao.textContent = 'Chuva moderada'
+        elementoIcone.textContent = '🌧️'
     }
     else if (65 === condicao || 67 === condicao || 82 === condicao) {
         elementoCondicao.textContent = 'Chuva forte'
+        elementoIcone.textContent = '⛈️'
     }
     else if (71 === condicao || 85 === condicao) {
         elementoCondicao.textContent = 'Neve leve'
+        elementoIcone.textContent = '❄️'
     }
     else if (73 === condicao || 77 === condicao) {
         elementoCondicao.textContent = 'Neve moderada'
+        elementoIcone.textContent = '🌨️'
     }
     else if (75 === condicao || 86 === condicao) {
         elementoCondicao.textContent = 'Neve forte'
+        elementoIcone.textContent = '❄️'
     }
     else if (95 === condicao || 97 === condicao) {
         elementoCondicao.textContent = 'Tempestade'
+        elementoIcone.textContent = '⛈️'
     }
     else if (96 === condicao || 99 === condicao) {
         elementoCondicao.textContent = 'Tempestade com granizo'
+        elementoIcone.textContent = '⛈️'
     };
 
 
@@ -101,6 +124,18 @@ function mostratempo(dadostempo) {
     preMax[4].textContent = Math.round(dadostempo.daily.temperature_2m_max[5]) + '°';
     preMin[4].textContent = Math.round(dadostempo.daily.temperature_2m_min[5]) + '°';
     console.log(dadostempo.daily);
+
+
+    previsao[2].textContent = new Date(dadostempo.daily.time[2]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
+    previsao[3].textContent = new Date(dadostempo.daily.time[3]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
+    previsao[4].textContent = new Date(dadostempo.daily.time[4
+
+    ]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
+
+
+    console.log(previsao[2].textContent);
+    console.log(previsao[3].textContent);
+    console.log(previsao[4].textContent);
 };
 
 navigator.geolocation.getCurrentPosition(localizacao);
