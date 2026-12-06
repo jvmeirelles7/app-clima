@@ -9,72 +9,78 @@
 </head>
 
 <body>
-    <div class="tempo-atual">
-        <h1 class="local" id="cidade">Rio de janeiro</h1>
-        <p class="graus" id="temperatura">30°</p>
-        <div class="info-clima">
-            <p id="condicao">Ensolarado</p>
-            <p id="max-min">33°/23°</p>
+    <div id="tela-principal">
+        <div class="tempo-atual">
+            <h1 class="local" id="cidade">Rio de janeiro</h1>
+            <p class="graus" id="temperatura">30°</p>
+            <div class="info-clima">
+                <p id="condicao">Ensolarado</p>
+                <p id="max-min">33°/23°</p>
+            </div>
+        </div>
+
+        <div class="previsao">
+            <h2>Previsão para 5 dias</h2>
+            <div class="datas">
+                <h3 class="dias">Hoje</h3>
+                <span class="icone">🌧️</span>
+                <p class="premin">22°</p>
+                <p class="premax">35°</p>
+            </div>
+            <div class="datas">
+                <h3 class="dias">Amanhã</h3>
+                <span class="icone">🌩️</span>
+                <p class="premin">20°</p>
+                <p class="premax">30°</p>
+            </div>
+            <div class="datas">
+                <h3 class="dias">Domingo</h3>
+                <span class="icone">☁️</span>
+                <p class="premin">20°</p>
+                <p class="premax">27°</p>
+            </div>
+            <div class="data-extras">
+                <h3 class="dias">Segunda</h3>
+                <span class="icone">🌦️</span>
+                <p class="premin">19°</p>
+                <p class="premax">25°</p>
+
+            </div>
+            <div class="data-extras">
+                <h3 class="dias">Terça-feira</h3>
+                <span class="icone">☀️</span>
+                <p class="premin">18°</p>
+                <p class="premax">20°</p>
+
+            </div>
+
+            <button class="prev-button" id="prev-button">Previsao 5 dias</button>
+        </div>
+
+        <div class="card-container">
+            <div class="card-item">
+                <p class="card-titulo">Umidade</p>
+                <p class="card-valor" id="umidade">88%</p>
+            </div>
+            <div class="card-item">
+                <p class="card-titulo">Sensação</p>
+                <p class="card-valor" id="sensacao">31°</p>
+            </div>
+            <div class="card-item">
+                <p class="card-titulo">Nascer do Sol</p>
+                <p class="card-valor" id="sol">5:00</p>
+            </div>
+            <div class="card-item">
+                <p class="card-titulo">UV</p>
+                <p class="card-valor" id="uv">Fraco</p>
+            </div>
         </div>
     </div>
 
-    <div class="previsao">
-        <h2>Previsão para 5 dias</h2>
-        <div class="datas">
-            <h3 class="dias">Hoje</h3>
-            <span class="icone">🌧️</span>
-            <p class="premin">22°</p>
-            <p class="premax">35°</p>
-        </div>
-        <div class="datas">
-            <h3 class="dias">Amanhã</h3>
-            <span class="icone">🌩️</span>
-            <p class="premin">20°</p>
-            <p class="premax">30°</p>
-        </div>
-        <div class="datas">
-            <h3 class="dias">Domingo</h3>
-            <span class="icone">☁️</span>
-            <p class="premin">20°</p>
-            <p class="premax">27°</p>
-        </div>
-        <div class="data-extras">
-            <h3 class="dias">Segunda</h3>
-            <span class="icone">🌦️</span>
-            <p class="premin">19°</p>
-            <p class="premax">25°</p>
-
-        </div>
-        <div class="data-extras">
-            <h3 class="dias">Terça-feira</h3>
-            <span class="icone">☀️</span>
-            <p class="premin">18°</p>
-            <p class="premax">20°</p>
-
-        </div>
-
-        <button class="prev-button" id="prev-button">Previsao 5 dias</button>
+    <div id="tela-previ" class="tela-previsao  oculta" >
+        <h1>Previsão do tempo para 5 dias</h1>
+        <button class="voltar-button" id="voltar-button">Voltar</button>
     </div>
-
-    <div class="card-container">
-        <div class="card-item">
-            <p class="card-titulo">Umidade</p>
-            <p class="card-valor" id="umidade">88%</p>
-        </div>
-        <div class="card-item">
-            <p class="card-titulo">Sensação</p>
-            <p class="card-valor" id="sensacao">31°</p>
-        </div>
-        <div class="card-item">
-            <p class="card-titulo">Nascer do Sol</p>
-            <p class="card-valor" id="sol">5:00</p>
-        </div>
-                <div class="card-item">
-            <p class="card-titulo">UV</p>
-            <p class="card-valor" id="uv">Fraco</p>
-        </div>
-    </div>
-
 
     <script src="script.js"></script>
 </body>

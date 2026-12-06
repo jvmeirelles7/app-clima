@@ -4,6 +4,7 @@ const elementoMaxMin = document.getElementById('max-min');
 const elementoCondicao = document.getElementById('condicao');
 const elementoIcone = document.querySelector('.icone');
 const elementoPrevButton = document.getElementById('prev-button');
+const elementoPrevisao = document.getElementById('tela-previ');
 
 
 // Função para obter a localização do usuário e buscar os dados de previsão do tempo
@@ -53,10 +54,15 @@ function mostratempo(dadostempo) {
 
     // Codicao do tempo
     const condicao = dadostempo.current.weather_code;
+    const ehDia = dadostempo.current.is_day;
     elementoCondicao.textContent = condicao;
     if (0 === condicao || 1 === condicao) {
         elementoCondicao.textContent = 'Céu limpo'
-        elementoIcone.textContent = '☀️'
+        if (1 === ehDia) {
+            elementoIcone.textContent = '☀️'
+        } else {
+            elementoIcone.textContent = '🌙'
+        }
     }
     else if (2 === condicao || 3 === condicao) {
         elementoCondicao.textContent = 'Nublado'
