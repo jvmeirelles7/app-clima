@@ -4,7 +4,9 @@ const elementoMaxMin = document.getElementById('max-min');
 const elementoCondicao = document.getElementById('condicao');
 const elementoIcone = document.querySelector('.icone');
 const elementoPrevButton = document.getElementById('prev-button');
-const elementoPrevisao = document.getElementById('tela-previ');
+const elementoVoltarButton = document.getElementById('voltar-button');
+const elementoTelaPrevisao = document.getElementById('tela-previ');
+const elementoTelaPrincipal = document.getElementById('tela-principal');
 
 
 // Função para obter a localização do usuário e buscar os dados de previsão do tempo
@@ -33,10 +35,14 @@ function mostralocal(dadoslocal) {
 
 // exibir
 elementoPrevButton.addEventListener('click', function () {
-    const previsao = document.querySelectorAll('.data-extras');
-    previsao.forEach((item) => {
-        item.style.display = 'flex';
-    });
+    elementoTelaPrevisao.classList.remove('oculta');
+    elementoTelaPrincipal.classList.add('oculta');
+});
+
+// voltar
+elementoVoltarButton.addEventListener('click', function () {
+    elementoTelaPrevisao.classList.add('oculta');
+    elementoTelaPrincipal.classList.remove('oculta');
 });
 
 
@@ -112,32 +118,46 @@ function mostratempo(dadostempo) {
 
     // PREVISAO 5 DIAS
     const previsao = document.querySelectorAll('.dias');
+    const detalheNome = document.querySelectorAll('.detalhe-nome');
     const preMax = document.querySelectorAll('.premax');
+    const detalheMax = document.querySelectorAll('.detalhe-max');
     const preMin = document.querySelectorAll('.premin');
+    const detalheMin = document.querySelectorAll('.detalhe-min');
 
-    preMax[0].textContent = Math.round(dadostempo.daily.temperature_2m_max[1]) + '°';
-    preMin[0].textContent = Math.round(dadostempo.daily.temperature_2m_min[1]) + '°';
+    preMax[0].textContent = Math.round(dadostempo.daily.temperature_2m_max[0]) + '°';
+    preMin[0].textContent = Math.round(dadostempo.daily.temperature_2m_min[0]) + '°';
+    detalheMax[0].textContent = Math.round(dadostempo.daily.temperature_2m_max[0]) + '°';
+    detalheMin[0].textContent = Math.round(dadostempo.daily.temperature_2m_min[0]) + '°';
 
-    preMax[1].textContent = Math.round(dadostempo.daily.temperature_2m_max[2]) + '°';
-    preMin[1].textContent = Math.round(dadostempo.daily.temperature_2m_min[2]) + '°';
+    preMax[1].textContent = Math.round(dadostempo.daily.temperature_2m_max[1]) + '°';
+    preMin[1].textContent = Math.round(dadostempo.daily.temperature_2m_min[1]) + '°';
+    detalheMax[1].textContent = Math.round(dadostempo.daily.temperature_2m_max[1]) + '°';
+    detalheMin[1].textContent = Math.round(dadostempo.daily.temperature_2m_min[1]) + '°';
 
-    preMax[2].textContent = Math.round(dadostempo.daily.temperature_2m_max[3]) + '°';
-    preMin[2].textContent = Math.round(dadostempo.daily.temperature_2m_min[3]) + '°';
+    preMax[2].textContent = Math.round(dadostempo.daily.temperature_2m_max[2]) + '°';
+    preMin[2].textContent = Math.round(dadostempo.daily.temperature_2m_min[2]) + '°';
+    detalheMax[2].textContent = Math.round(dadostempo.daily.temperature_2m_max[2]) + '°';
+    detalheMin[2].textContent = Math.round(dadostempo.daily.temperature_2m_min[2]) + '°';
 
-    preMax[3].textContent = Math.round(dadostempo.daily.temperature_2m_max[4]) + '°';
-    preMin[3].textContent = Math.round(dadostempo.daily.temperature_2m_min[4]) + '°';
+    preMax[3].textContent = Math.round(dadostempo.daily.temperature_2m_max[3]) + '°';
+    preMin[3].textContent = Math.round(dadostempo.daily.temperature_2m_min[3]) + '°';
+    detalheMax[3].textContent = Math.round(dadostempo.daily.temperature_2m_max[3]) + '°';
+    detalheMin[3].textContent = Math.round(dadostempo.daily.temperature_2m_min[3]) + '°';
 
-    preMax[4].textContent = Math.round(dadostempo.daily.temperature_2m_max[5]) + '°';
-    preMin[4].textContent = Math.round(dadostempo.daily.temperature_2m_min[5]) + '°';
+    preMax[4].textContent = Math.round(dadostempo.daily.temperature_2m_max[4]) + '°';
+    preMin[4].textContent = Math.round(dadostempo.daily.temperature_2m_min[4]) + '°';
+    detalheMax[4].textContent = Math.round(dadostempo.daily.temperature_2m_max[4]) + '°';
+    detalheMin[4].textContent = Math.round(dadostempo.daily.temperature_2m_min[4]) + '°';
     console.log(dadostempo.daily);
 
 
     previsao[2].textContent = new Date(dadostempo.daily.time[2]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
     previsao[3].textContent = new Date(dadostempo.daily.time[3]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
-    previsao[4].textContent = new Date(dadostempo.daily.time[4
+    previsao[4].textContent = new Date(dadostempo.daily.time[4]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
 
-    ]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
-
+    detalheNome[2].textContent = new Date(dadostempo.daily.time[2]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
+    detalheNome[3].textContent = new Date(dadostempo.daily.time[3]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
+    detalheNome[4].textContent = new Date(dadostempo.daily.time[4]).toLocaleDateString('pt-BR', { weekday: 'short', timeZone: "UTC" });
 
     console.log(previsao[2].textContent);
     console.log(previsao[3].textContent);

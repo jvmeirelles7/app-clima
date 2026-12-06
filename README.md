@@ -1,48 +1,76 @@
-# 🌤️ Weather App — Aplicativo de Clima
+# 🌤️ Weather App
 
-Um aplicativo de previsão do tempo desenvolvido com **HTML, CSS e JavaScript**, com o objetivo de apresentar informações meteorológicas de forma simples, moderna e intuitiva.
+**Aplicativo de previsão meteorológica desenvolvido com foco em Front-end, experiência do usuário e consumo de APIs.**
 
-🚧 **Status: Em desenvolvimento**
+O Weather App é um projeto pessoal desenvolvido com HTML, CSS e JavaScript, inspirado na experiência visual e funcional dos aplicativos de previsão do tempo presentes em dispositivos móveis.
 
-Estou desenvolvendo este projeto diariamente, adicionando funcionalidades, aprimorando o visual e aprendendo novas tecnologias durante o processo.
+A aplicação utiliza a geolocalização do navegador para identificar a localização do usuário e consultar informações meteorológicas em tempo real, apresentando dados climáticos atuais e previsões para os próximos cinco dias.
+
+🚧 **Status: Em desenvolvimento contínuo**
+
+O projeto está em constante evolução, recebendo melhorias na interface, implementação de funcionalidades e aprimoramentos na organização e qualidade do código.
 
 ---
 
-## 📸 Prévia do projeto
+## 📸 Preview
 
-> Em breve: imagens da interface do aplicativo.
+> Capturas de tela da aplicação serão adicionadas em breve.
+
+---
 
 ## ✨ Funcionalidades
 
-- [x] Estrutura inicial da interface.
-- [x] Exibição da temperatura.
-- [x] Previsão do tempo para cinco dias (estrutura visual).
-- [x] Cards de informações meteorológicas.
-- [x] Estilização com CSS.
-- [x] Layout utilizando Flexbox e Grid.
-- [x] Captura da localização do usuário.
-- [x] Integração inicial com API de clima.
-- [x] Buscar dados meteorológicos reais.
-- [ ] Atualizar automaticamente as informações na interface.
-- [ ] Exibir previsão real para os próximos cinco dias.
-- [ ] Adicionar ícones para as condições climáticas.
-- [ ] Melhorar a responsividade para dispositivos móveis.
+- [x] Interface inspirada em aplicativos meteorológicos mobile.
+- [x] Captura da localização através do navegador.
+- [x] Identificação da cidade do usuário.
+- [x] Consulta de dados meteorológicos reais.
+- [x] Exibição da temperatura atual.
+- [x] Temperaturas máxima e mínima.
+- [x] Identificação das condições climáticas.
+- [x] Ícones dinâmicos para a condição climática atual.
+- [x] Previsão meteorológica para cinco dias.
+- [x] Exibição dinâmica das temperaturas da previsão.
+- [x] Navegação entre tela principal e previsão detalhada.
+- [x] Interface com cards de informações meteorológicas.
+- [ ] Atualização dinâmica de umidade e sensação térmica.
+- [ ] Exibição do nascer do sol e índice UV.
+- [ ] Ícones dinâmicos para cada dia da previsão.
+- [ ] Tratamento de erros e permissões de localização.
+- [ ] Aprimoramento da responsividade.
+- [ ] Melhorias contínuas na interface e experiência do usuário.
 
-## 🛠️ Tecnologias utilizadas
+---
 
-| Tecnologia | Utilização |
+## 🛠️ Tecnologias
+
+| Tecnologia | Aplicação |
 |---|---|
-| HTML5 | Estrutura da aplicação |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Lógica e manipulação do DOM |
+| HTML5 | Estrutura e organização da interface |
+| CSS3 | Estilização, Flexbox e CSS Grid |
+| JavaScript | Lógica da aplicação e manipulação do DOM |
+| Fetch API | Consumo de serviços externos |
 | Open-Meteo API | Consulta de dados meteorológicos |
-| Geolocation API | Obtenção da localização do usuário |
+| Geolocation API | Obtenção das coordenadas geográficas |
+| BigDataCloud API | Identificação da localização |
+| JavaScript Date | Manipulação e formatação de datas |
 
-## 🌎 API utilizada
+---
 
-Este projeto utiliza a [Open-Meteo](https://open-meteo.com/), uma API de previsão meteorológica.
+## 🌎 Integrações e APIs
 
-A API permite consultar informações utilizando coordenadas geográficas, como latitude e longitude.
+**Open-Meteo**
+
+API utilizada para consultar informações meteorológicas, incluindo temperatura atual, condições climáticas e previsão diária.
+
+🔗 https://open-meteo.com/
+
+**BigDataCloud**
+
+Serviço utilizado para converter coordenadas geográficas em informações de localização, permitindo identificar a cidade do usuário.
+
+🔗 https://www.bigdatacloud.com/
+
+---
 
 ## 📂 Estrutura do projeto
 
@@ -57,40 +85,35 @@ weather-app/
     └── home.jpg
 ```
 
-## 📚 Objetivo do projeto
+---
 
-Este projeto faz parte da minha jornada de aprendizado em desenvolvimento web focado em Front-end.
+## 💡 Objetivos e desenvolvimento
 
-Meu objetivo é praticar e aprimorar meus conhecimentos em:
+Este projeto faz parte da minha evolução como desenvolvedor Front-end, colocando em prática conhecimentos adquiridos durante meus estudos e transformando conceitos em uma aplicação funcional.
 
-- HTML e estruturação de páginas.
-- CSS, Flexbox e CSS Grid.
-- JavaScript e manipulação do DOM.
-- Consumo de APIs utilizando Fetch.
-- Geolocalização do navegador.
-- Responsividade e experiência do usuário.
+Durante o desenvolvimento, busco aprimorar:
 
-## 📅 Diário de desenvolvimento
+- Manipulação do DOM e eventos JavaScript.
+- Consumo de APIs e requisições assíncronas.
+- Tratamento e interpretação de dados JSON.
+- Geolocalização e integração com serviços externos.
+- Organização, legibilidade e manutenção do código.
+- Desenvolvimento de interfaces intuitivas e responsivas.
+- Experiência do usuário (UX) e apresentação visual.
 
-Estou atualizando este repositório diariamente para registrar minha evolução, implementar melhorias e acompanhar o desenvolvimento do aplicativo.
-
-**29/11/2026 — Desenvolvimento inicial**
-- Criação da estrutura HTML.
-- Desenvolvimento inicial do layout com CSS.
-- Criação dos cards meteorológicos.
-- Implementação da captura de localização.
-- Primeiros testes de integração com a API Open-Meteo.
-
-*Novas atualizações serão registradas conforme o projeto evoluir.*
+O desenvolvimento é contínuo, com atualizações frequentes voltadas à evolução técnica e à qualidade da aplicação.
 
 ---
 
-## 🚀 Próximas atualizações
+## 🚀 Próximos passos
 
-O projeto continua em desenvolvimento. Novas funcionalidades, melhorias visuais e correções serão adicionadas ao longo dos próximos dias.
+O objetivo é continuar evoluindo o Weather App, implementando novas funcionalidades, aprimorando a responsividade e tornando a experiência cada vez mais completa.
 
-⭐ Se gostou do projeto, considere deixar uma estrela no repositório!
+Novas melhorias serão incorporadas progressivamente ao projeto.
 
-**Desenvolvido por mim, com dedicação e aprendizado diário.**
+---
 
-## atualizado 02/11/2026
+**Desenvolvido por João Vitor**
+
+*Projeto pessoal de estudo e evolução em desenvolvimento Front-end.*
+
