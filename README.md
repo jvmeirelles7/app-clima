@@ -80,9 +80,6 @@ weather-app/
 ├── index.html
 ├── style.css
 ├── script.js
-│
-└── imagem/
-    └── home.jpg
 ```
 
 ---
@@ -116,4 +113,3 @@ Novas melhorias serão incorporadas progressivamente ao projeto.
 **Desenvolvido por João Vitor**
 
 *Projeto pessoal de estudo e evolução em desenvolvimento Front-end.*
-
